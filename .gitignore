@@ -1,0 +1,45 @@
+# Secrets and local environment
+.env
+.env.*
+.env.example
+!.env.template
+
+# Local handoff / troubleshooting notes
+AGENT.md
+error.md
+
+# Local launch scripts requested out of commits
+*.cmd
+*.ps1
+
+# Runtime logs
+*.log
+*.err.log
+
+# Databases and generated model/runtime data
+*.db
+backend/climaterisk-local.db
+backend/models/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
